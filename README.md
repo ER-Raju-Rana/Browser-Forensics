@@ -15,8 +15,8 @@ https://github.com/ER-Raju-Rana/Browser-Forensics/blob/main/ChromeEdgeHistory.sq
    
 
 # Analysis of Firefox Browsing History. 
-Location On Windows :  
-Location on Mac :  
+Location On Windows : C:\Users\<Username>\AppData\Mozilla\Firefox\Profiles\<Profile>\places.sqlite   
+Location on Mac : /Users/<Username>/Application Support/Firefox/Profiles/<Profile>/places.sqlite     
 
 https://github.com/ER-Raju-Rana/Browser-Forensics/blob/main/FirefoxHistory.sql
 
