@@ -4,8 +4,8 @@ Analysis of User's Browsing History.
 # Analysis of Chrome and Microsoft Edge History. 
 Location On Windows :  
 
-Chrome Browser : C:\Users\`<Username>`\AppData\Local\Google\Chrome\User Data\Default\History.  
-Edge Browser : C:\Users\`<Username>`\AppData\Local\Microsoft\Edge\User Data\Default\History.  
+Chrome Browser : `C:\Users\<Username>\AppData\Local\Google\Chrome\User Data\Default\History`.  
+Edge Browser : `C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Default\History`.  
   
 Location on Mac :  
 Chrome Browser : /Users/`<Username>`/Library/Application Support/Google/Chrome/Default/History.  
