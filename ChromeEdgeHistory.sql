@@ -4,7 +4,7 @@ Edge Browser : C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Defaul
   
 Location on Mac :  
 Chrome Browser : /Users/<Username>/Library/Application Support/Google/Chrome/Default/History  
-Edge Browser : C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Default\History  
+Edge Browser : /Users/<Username>/Library/Application Support/Microsoft Edge/Default/History
   
 
 ## Google or Bing Search:
