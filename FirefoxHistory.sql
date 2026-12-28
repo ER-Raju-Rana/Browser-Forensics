@@ -1,4 +1,8 @@
+# Firefox History Database Location
 
+Windows	%APPDATA%\Mozilla\Firefox\Profiles\<Profile>\places.sqlite
+macOS	~/Library/Application Support/Firefox/Profiles/<Profile>/places.sqlite
+    
 ###################################################################################################################################
 # Firefox Browser - Google or Bind Search
 
