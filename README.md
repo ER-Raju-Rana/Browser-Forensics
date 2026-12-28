@@ -35,7 +35,7 @@ Default profile:
 `/Users/<Username>/Library/Safari/History.db-shm`.  
 
 
-Additional profiles (Safari 17+):
+Additional profiles (Safari 17+):  
 `/Users/<Username>/Containers/com.apple.Safari/Data/Library/Safari/Profiles/<UUID>/History.db`.  
 `/Users/<Username>/Containers/com.apple.Safari/Data/Library/Safari/Profiles/<UUID>/History.db-wal`.  
 `/Users/<Username>/Containers/com.apple.Safari/Data/Library/Safari/Profiles/<UUID>/History.db-shm`.  
