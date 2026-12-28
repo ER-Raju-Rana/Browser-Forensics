@@ -7,6 +7,20 @@ Chrome Browser : /Users/<Username>/Library/Application Support/Google/Chrome/Def
 Edge Browser : C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Default\History  
   
 
+## Google or Bing Search:
+
+  SELECT
+    datetime(v.visit_time / 1000000 - 11644473600, 'unixepoch', 'localtime') AS Search_Time,
+    k.term AS Search_Query,
+    u.url AS Search_URL,
+    u.title AS Page_Title
+FROM keyword_search_terms k
+JOIN urls u ON k.url_id = u.id
+JOIN visits v ON u.id = v.url
+ORDER BY v.visit_time DESC;
+
+##########################################################################################################################################
+
 
 #SQL query for Browser History / URL Visited.  
 
@@ -22,7 +36,8 @@ LEFT JOIN visits rv ON v.from_visit = rv.id
 LEFT JOIN urls ref ON rv.url = ref.id
 ORDER BY v.visit_time DESC;
 
-===========================================================
+##########################################################################################################################################
+
 # SQL query for the File Downloads.
 
 SELECT
@@ -48,4 +63,4 @@ LEFT JOIN downloads_url_chains ru
     AND ru.chain_index = 0
 ORDER BY d.start_time DESC;
 
-=============================
+##########################################################################################################################################
