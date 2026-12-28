@@ -9,7 +9,7 @@ Edge Browser : `C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Defau
   
 Location on Mac :  
 Chrome Browser : `/Users/<Username>/Library/Application Support/Google/Chrome/Default/History`.  
-Edge Browser : `C:\Users\`<Username>`\AppData\Local\Microsoft\Edge\User Data\Default\History`.  
+Edge Browser : `C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Default\History`.  
 
   
 Queries :   
