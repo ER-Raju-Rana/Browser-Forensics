@@ -9,7 +9,7 @@ Edge Browser : `C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Defau
   
 Location on Mac :  
 Chrome Browser : `/Users/<Username>/Library/Application Support/Google/Chrome/Default/History`.  
-Edge Browser : `C:\Users\<Username>\AppData\Local\Microsoft\Edge\User Data\Default\History`.  
+Edge Browser : `/Users/<Username>/Library/Application Support/Microsoft Edge/Default/History`.  
 
   
 Queries :   
@@ -19,7 +19,7 @@ https://github.com/ER-Raju-Rana/Browser-Forensics/blob/main/ChromeEdgeHistory.sq
 # Analysis of Firefox Browsing History. 
 
 Location On Windows : `C:\Users\<Username>\AppData\Mozilla\Firefox\Profiles\<Profile>\places.sqlite`   
-Location on Mac : `/Users/`<Username>`/Application Support/Firefox/Profiles/<Profile>/places.sqlite`     
+Location on Mac : `/Users/<Username>/Application Support/Firefox/Profiles/<Profile>/places.sqlite`     
 
 https://github.com/ER-Raju-Rana/Browser-Forensics/blob/main/FirefoxHistory.sql
 
